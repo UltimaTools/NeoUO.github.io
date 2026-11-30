@@ -1,4 +1,4 @@
-<!DOCTYPE html><html><head><title>Player - NeoUO API</title><link rel="stylesheet" type="text/css" href="./wiki.css"><script src="./wiki.js"></script><script src="./search.js" defer></script></head><body><div class="wiki-layout"><nav class="wiki-sidebar"><div class="wiki-version"><a href="./index.html">NeoUO API v0.0.271</a></div><div class="wiki-search" data-version="0.0.271"><input id="wiki-search-input" class="wiki-search-input" type="search" placeholder="Search API..." autocomplete="off" spellcheck="false" aria-label="Search API" aria-controls="wiki-search-results" aria-expanded="false"><div id="wiki-search-results" class="wiki-search-results" role="listbox" hidden></div></div><div class="wiki-nav"><a class="wiki-nav-link" href="./AutoLoot.html">AutoLoot</a>
+<!DOCTYPE html><html><head><title>Player - NeoUO API</title><link rel="stylesheet" type="text/css" href="./wiki.css"><script src="./wiki.js"></script><script src="./search.js" defer></script></head><body><div class="wiki-layout"><nav class="wiki-sidebar"><div class="wiki-version"><a href="./index.html">NeoUO API v0.0.272</a></div><div class="wiki-search" data-version="0.0.272"><input id="wiki-search-input" class="wiki-search-input" type="search" placeholder="Search API..." autocomplete="off" spellcheck="false" aria-label="Search API" aria-controls="wiki-search-results" aria-expanded="false"><div id="wiki-search-results" class="wiki-search-results" role="listbox" hidden></div></div><div class="wiki-nav"><a class="wiki-nav-link" href="./AutoLoot.html">AutoLoot</a>
 <a class="wiki-nav-link" href="./AutoLoot.AutoLootItem.html">AutoLoot.AutoLootItem</a>
 <a class="wiki-nav-link" href="./BandageHeal.html">BandageHeal</a>
 <a class="wiki-nav-link" href="./BuyAgent.html">BuyAgent</a>
@@ -272,8 +272,11 @@
 <h3 class="wiki-entry-name">Fame</h3>
 <div class="wiki-syntax"><span class="wiki-label">Syntax:</span> <code>Player.Fame</code></div>
 <div class="wiki-returns"><span class="wiki-label">Returns:</span> <code>Int32</code></div>
-<p class="wiki-desc">Fame has to be reverse engineered from the title so it is just ranges:
-0: neutral - 3 is highest fame</p>
+<p class="wiki-desc">The player's exact Fame as reported by the server, or 0 before it has been
+captured. Reading never blocks: when the cached value is stale it is refreshed
+in the background from the Loyalty Rating context menu, and this returns the
+last known value in the meantime. On servers that offer no Loyalty Rating entry
+the value simply stays 0.</p>
 </div>
 <div class="wiki-entry" id="P-Scripting-Player-FasterCastRecovery">
 <h3 class="wiki-entry-name">FasterCastRecovery</h3>
@@ -401,8 +404,11 @@ range. Combats end about 5 seconds after the last combat event.</p>
 <h3 class="wiki-entry-name">Karma</h3>
 <div class="wiki-syntax"><span class="wiki-label">Syntax:</span> <code>Player.Karma</code></div>
 <div class="wiki-returns"><span class="wiki-label">Returns:</span> <code>Int32</code></div>
-<p class="wiki-desc">Karma has to be reverse engineered from the title so it is just ranges:
--5: most evil, 0: neutral, 5 most good</p>
+<p class="wiki-desc">The player's exact Karma as reported by the server, or 0 before it has been
+captured. Reading never blocks: when the cached value is stale it is refreshed
+in the background from the Loyalty Rating context menu, and this returns the
+last known value in the meantime. On servers that offer no Loyalty Rating entry
+the value simply stays 0.</p>
 </div>
 <div class="wiki-entry" id="P-Scripting-Player-KarmaTitle">
 <h3 class="wiki-entry-name">KarmaTitle</h3>
