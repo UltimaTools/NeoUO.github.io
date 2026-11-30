@@ -1198,7 +1198,7 @@
       "itemKind": "property",
       "itemClass": "Mobile",
       "itemName": "Fame",
-      "itemDescription": "Fame has to be reverse engineered from the title so it is just ranges:\n0: neutral - 3 is highest fame",
+      "itemDescription": "The mobile's Fame. Only the player's own Fame is captured exactly (via the\nLoyalty Rating context menu, see `Player.Fame`); for other mobiles this holds\nwhatever the server last reported, otherwise 0.",
       "flagAutocomplete": false
     },
     {
@@ -1208,7 +1208,7 @@
       "itemKind": "property",
       "itemClass": "Mobile",
       "itemName": "Karma",
-      "itemDescription": "Karma has to be reverse engineered from the title so it is just ranges:\n-5: most evil, 0: neutral, 5 most good",
+      "itemDescription": "The mobile's Karma. Only the player's own Karma is captured exactly (via the\nLoyalty Rating context menu, see `Player.Karma`); for other mobiles this holds\nwhatever the server last reported, otherwise 0.",
       "flagAutocomplete": false
     },
     {
@@ -1918,7 +1918,7 @@
       "itemKind": "property",
       "itemClass": "Player",
       "itemName": "Fame",
-      "itemDescription": "Fame has to be reverse engineered from the title so it is just ranges:\n0: neutral - 3 is highest fame",
+      "itemDescription": "The player's exact Fame as reported by the server, or 0 before it has been\ncaptured. Reading never blocks: when the cached value is stale it is refreshed\nin the background from the Loyalty Rating context menu, and this returns the\nlast known value in the meantime. On servers that offer no Loyalty Rating entry\nthe value simply stays 0.",
       "flagAutocomplete": false
     },
     {
@@ -1928,7 +1928,7 @@
       "itemKind": "property",
       "itemClass": "Player",
       "itemName": "Karma",
-      "itemDescription": "Karma has to be reverse engineered from the title so it is just ranges:\n-5: most evil, 0: neutral, 5 most good",
+      "itemDescription": "The player's exact Karma as reported by the server, or 0 before it has been\ncaptured. Reading never blocks: when the cached value is stale it is refreshed\nin the background from the Loyalty Rating context menu, and this returns the\nlast known value in the meantime. On servers that offer no Loyalty Rating entry\nthe value simply stays 0.",
       "flagAutocomplete": false
     },
     {
