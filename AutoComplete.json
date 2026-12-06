@@ -2368,7 +2368,7 @@
       "itemKind": "property",
       "itemClass": "Player",
       "itemName": "Notoriety",
-      "itemDescription": "Player notoriety\n    1: blue, innocent\n    2: green, friend\n    3: gray, neutral\n    4: gray, criminal\n    5: orange, enemy\n    6: red, hostile \n    6: yellow, invulnerable",
+      "itemDescription": "Player notoriety\n    1: blue, innocent\n    2: green, friend\n    3: gray, neutral\n    4: gray, criminal\n    5: orange, enemy\n    6: red, hostile\n    6: yellow, invulnerable",
       "flagAutocomplete": false
     },
     {
@@ -8453,7 +8453,7 @@
       "itemKind": "method",
       "itemClass": "Player",
       "itemName": "Run",
-      "itemDescription": "Run one step in the specified direction and wait for the confirmation of the new position by the server.\nIf the character is not facing the direction, the first step only \"turn\" the Player in the required direction.\n\nInfo:\nWalking:  5 tiles/sec (~200ms between each step)\nRunning: 10 tiles/sec (~100ms between each step)",
+      "itemDescription": "Run one step in the specified direction and wait for the confirmation of the new position by the server.\nIf the character is not facing the direction, the first step only \"turn\" the Player in the required direction.\n            \n            \nInfo:\nWalking:  5 tiles/sec (~200ms between each step)\nRunning: 10 tiles/sec (~100ms between each step)",
       "flagAutocomplete": false
     },
     {
@@ -8896,7 +8896,7 @@
     },
     {
       "returnType": "Int32",
-      "returnDesc": "n: value of the propery \n0: property not found.\n1: property found, but not numeric.",
+      "returnDesc": "n: value of the propery\n0: property not found.\n1: property found, but not numeric.",
       "paramList": [
         {
           "itemName": "name",
@@ -8924,7 +8924,7 @@
       "itemKind": "method",
       "itemClass": "Player",
       "itemName": "UpdateKarma",
-      "itemDescription": "Costly! \nUpdates the Fame and Karma of the Mobile, but it can take as long as 1 second to complete.",
+      "itemDescription": "Costly!\nUpdates the Fame and Karma of the Mobile, but it can take as long as 1 second to complete.",
       "flagAutocomplete": false
     },
     {
@@ -9452,7 +9452,7 @@
     },
     {
       "returnType": "Int32",
-      "returnDesc": "Lock status:\n     0: Up     \n     1: Down \n     2: Locked \n    -1: Error",
+      "returnDesc": "Lock status:\n     0: Up\n     1: Down\n     2: Locked\n    -1: Error",
       "paramList": [
         {
           "itemName": "skillname",
@@ -9488,7 +9488,7 @@
           "itemType": "Int32",
           "itemHasDefault": false,
           "itemDefaultValue": "",
-          "itemDescription": "Lock status:\n     0: Up     \n     1: Down \n     2: Locked",
+          "itemDescription": "Lock status:\n     0: Up\n     1: Down\n     2: Locked",
           "itemAcceptedTypes": []
         }
       ],
@@ -9502,7 +9502,7 @@
     },
     {
       "returnType": "Int32",
-      "returnDesc": "Lock status:\n     0: Up     \n     1: Down \n     2: Locked",
+      "returnDesc": "Lock status:\n     0: Up\n     1: Down\n     2: Locked",
       "paramList": [
         {
           "itemName": "statname",
@@ -9538,7 +9538,7 @@
           "itemType": "Int32",
           "itemHasDefault": false,
           "itemDefaultValue": "",
-          "itemDescription": "Lock status:\n     0: Up     \n     1: Down \n     2: Locked",
+          "itemDescription": "Lock status:\n     0: Up\n     1: Down\n     2: Locked",
           "itemAcceptedTypes": []
         }
       ],
