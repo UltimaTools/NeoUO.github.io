@@ -1,4 +1,4 @@
-<!DOCTYPE html><html><head><title>Player - NeoUO API</title><link rel="stylesheet" type="text/css" href="./wiki.css"><script src="./wiki.js"></script><script src="./search.js" defer></script></head><body><div class="wiki-layout"><nav class="wiki-sidebar"><div class="wiki-version"><a href="./index.html">NeoUO API v0.0.274</a></div><div class="wiki-search" data-version="0.0.274"><input id="wiki-search-input" class="wiki-search-input" type="search" placeholder="Search API..." autocomplete="off" spellcheck="false" aria-label="Search API" aria-controls="wiki-search-results" aria-expanded="false"><div id="wiki-search-results" class="wiki-search-results" role="listbox" hidden></div></div><div class="wiki-nav"><a class="wiki-nav-link" href="./AutoLoot.html">AutoLoot</a>
+<!DOCTYPE html><html><head><title>Player - NeoUO API</title><link rel="stylesheet" type="text/css" href="./wiki.css"><script src="./wiki.js"></script><script src="./search.js" defer></script></head><body><div class="wiki-layout"><nav class="wiki-sidebar"><div class="wiki-version"><a href="./index.html">NeoUO API v0.0.275</a></div><div class="wiki-search" data-version="0.0.275"><input id="wiki-search-input" class="wiki-search-input" type="search" placeholder="Search API..." autocomplete="off" spellcheck="false" aria-label="Search API" aria-controls="wiki-search-results" aria-expanded="false"><div id="wiki-search-results" class="wiki-search-results" role="listbox" hidden></div></div><div class="wiki-nav"><a class="wiki-nav-link" href="./AutoLoot.html">AutoLoot</a>
 <a class="wiki-nav-link" href="./AutoLoot.AutoLootItem.html">AutoLoot.AutoLootItem</a>
 <a class="wiki-nav-link" href="./BandageHeal.html">BandageHeal</a>
 <a class="wiki-nav-link" href="./BuyAgent.html">BuyAgent</a>
@@ -535,7 +535,7 @@ NOTE: On some server the Serial return by this function doesn't match the mount 
     3: gray, neutral
     4: gray, criminal
     5: orange, enemy
-    6: red, hostile 
+    6: red, hostile
     6: yellow, invulnerable</p>
 </div>
 <div class="wiki-entry" id="P-Scripting-Player-Paralized">
@@ -1359,7 +1359,8 @@ Go to the position supplied using Client-provided pathfinding.</p>
 <div class="wiki-syntax"><span class="wiki-label">Syntax:</span> <code>Player.Run(direction)</code></div>
 <p class="wiki-desc">Run one step in the specified direction and wait for the confirmation of the new position by the server.
 If the character is not facing the direction, the first step only "turn" the Player in the required direction.
-
+            
+            
 Info:
 Walking:  5 tiles/sec (~200ms between each step)
 Running: 10 tiles/sec (~100ms between each step)</p>
@@ -1435,8 +1436,8 @@ Ninjitsu
 Spell Weaving
 Imbuing</li>
 <li><code class="wiki-param-name">status</code> <span class="wiki-param-type">(Int32)</span>: Lock status:
-     0: Up     
-     1: Down 
+     0: Up
+     1: Down
      2: Locked</li></ul></div></div>
 <div class="wiki-returns-section"><span class="wiki-label">Returns:</span> <code>Void</code></div>
 </div>
@@ -1448,8 +1449,8 @@ Imbuing</li>
 Dexterity
 Intelligence</li>
 <li><code class="wiki-param-name">status</code> <span class="wiki-param-type">(Int32)</span>: Lock status:
-     0: Up     
-     1: Down 
+     0: Up
+     1: Down
      2: Locked</li></ul></div></div>
 <div class="wiki-returns-section"><span class="wiki-label">Returns:</span> <code>Void</code></div>
 </div>
@@ -1549,7 +1550,7 @@ NOTE: This function is slow.</p>
 <div class="wiki-entry" id="M-Scripting-Player-UpdateKarma">
 <h3 class="wiki-entry-name">UpdateKarma</h3>
 <div class="wiki-syntax"><span class="wiki-label">Syntax:</span> <code>Player.UpdateKarma()</code></div>
-<p class="wiki-desc">Costly! 
+<p class="wiki-desc">Costly!
 Updates the Fame and Karma of the Mobile, but it can take as long as 1 second to complete.</p>
 
 <div class="wiki-returns-section"><span class="wiki-label">Returns:</span> <code>Boolean</code></div>
