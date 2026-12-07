@@ -3474,6 +3474,16 @@
     {
       "propertyType": "Int32",
       "isStatic": true,
+      "xmlKey": "F:Scripting.PathFinding.BurstHandGapMs",
+      "itemKind": "property",
+      "itemClass": "PathFinding",
+      "itemName": "BurstHandGapMs",
+      "itemDescription": "Gap between movement keys offered to the client.\n            \nThe OSI client takes a movement key on a fixed step timer and *discards* any key that\narrives while it is still stepping — it does not queue them. Measured on client_beta:\n~110-130 ms per running step on Eventine, ~200 ms on the Atlantic shard, and four\nrequests went out before the first acknowledgement, so the timer is local and not\ngated on the server. A gap just under the timer is the worst case: offers land before\nthe client is ready and are thrown away, so the run pays two gaps per tile (150 ms\nagainst a 200 ms timer cost 376-425 ms/tile). Offering well under the timer finds the\nwindow within one gap and tracks the client's own cadence (30 ms gave 219-224 ms/tile).\nA refused key only costs a discarded keystroke — the burst counts the requests the\nclient emits, not the keys it offers — so a small gap is the safe direction. Raise it\nonly if the client is being flooded for another reason.",
+      "flagAutocomplete": false
+    },
+    {
+      "propertyType": "Int32",
+      "isStatic": true,
       "xmlKey": "F:Scripting.PathFinding.MaxPathEntranceDistance",
       "itemKind": "property",
       "itemClass": "PathFinding",
