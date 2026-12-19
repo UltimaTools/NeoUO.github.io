@@ -1,7 +1,7 @@
 {
-  "version": "0.0.280",
-  "tag": "v0.0.280-alpha-net10-linux",
+  "version": "0.0.281",
+  "tag": "v0.0.281-alpha-net10-linux",
   "baseUrl": "https://releases.neouo.net/alpha/neouo-net10-linux/",
-  "publishedAt": "2026-12-13T08:38:57Z",
-  "downloadUrl": "https://releases.neouo.net/alpha/neouo-net10-linux/neouo-net10-linux-0.0.280-alpha.tar.gz"
+  "publishedAt": "2026-12-19T02:54:59Z",
+  "downloadUrl": "https://releases.neouo.net/alpha/neouo-net10-linux/neouo-net10-linux-0.0.281-alpha.tar.gz"
 }
